@@ -1,11 +1,10 @@
-baseURL : "https://hayato-n.github.io"
+baseURL : "https://hayato-n.github.io/"
 languageCode : en
 title : "Hayato Nishi"
 theme : "PaperMod"
 defaultContentLanguage: en
 
-# canonifyurls: true
-enableInlineShortcodes: true
+# enableInlineShortcodes: true
 enableRobotsTXT: true
 buildDrafts: false
 buildFuture: false
@@ -16,41 +15,27 @@ googleAnalytics: G-GCERDVD924
 
 menu:
     main:
-        - identifier: About
-          name: About
-          url: /About/
+        - name: About
+          url: /about/
           weight: 1
-        - identifier: Publications
-          name: Publications
-          url: /Publications/
+        - name: Publications
+          url: /publications/
           weight: 2
-        - identifier: Books
-          name: Books
-          url: /Books/
+        - name: Books
+          url: /books/
           weight: 3
-        - identifier: Blogs
-          name: Blogs
-          url: /Blogs/
+        - name: Blogs
+          url: /blogs/
           weight: 4
-        - identifier: Lectures
-          name: Lectures
-          url: /Lectures/
+        - name: Lectures
+          url: /lectures/
           weight: 4
-        # - name: search
-        #   url: search/
-        #   weight: 5
-        # - identifier: others
-        #   name: others
-        #   url: /others
-        #   weight: 5
-        - name: tags
-          # parent: others
-          url: /tags
-          weight: 5
-        - name: privacy policy
-          # parent: others
-          url: /privacy-policy
-          weight: 5
+        - name: Others
+          url: /others/
+          weight: 6
+        - name: Search
+          url: /search/
+          weight: 7
 
 outputs:
     home:
@@ -62,10 +47,15 @@ params:
     env: production # to enable google analytics, opengraph, twitter-cards and schema.
     author: Hayato Nishi
 
-    ShowReadingTime: true
+    ShowReadingTime: false
+    ShowShareButtons: false
+    hideMeta: true
+    DateFormat: "2006-01-02"
 
     ShowToc: true
     TocOpen: true
+
+    ShowCodeCopyButtons: true
 
     profileMode:
         enabled: true
@@ -79,14 +69,10 @@ params:
         buttons:
             - name: About Me
               url: about
-            - name: New Info (Blog)
+            - name: Publications
+              url: /publications/
+            - name: News (Blog)
               url: blogs
-            # name: About
-            # url: About
-            # name: Github
-            # url: "https://github.com/"
-        ShowShareButtons: true
-        ShareBottuns: ["github"]
 
     socialIcons:
       - name: "github"
